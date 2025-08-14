@@ -1,0 +1,282 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+  color: black;
+}
+
+/* HEADER */
+header {
+  background-image: url("1.png");
+  min-height: 50vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 40px 20px;
+  color: white;
+  font-family: 'Luckiest Guy', cursive;
+}
+
+.te {
+  max-width: 380px;
+}
+
+.te h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.ft {
+  font-family: 'Luckiest Guy', cursive;
+  margin-bottom: 20px;
+  text-decoration-thickness: 10px;
+}
+
+.te p {
+  font-size: 1rem;
+  font-family: 'Open Sans', cursive;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  text-align: justify;
+  text-indent: -2;
+  
+}
+
+/* BOTÕES */
+.but, .but2 {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 20px;
+  padding: 12px 20px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.but {
+  background-color: white;
+  color: black;
+}
+
+.but2 {
+  background-color: black;
+  color: white;
+}
+
+/* SEÇÕES */
+section {
+  max-width: 428px;
+  margin: 40px auto;
+  padding: 40px 24px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* TÍTULOS */
+section h2 {
+  font-family: 'Open Sans', cursive;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+/* SEC1 */
+.sec1 {
+  background-image: url("2.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 16rem;
+  max-width: 16rem;
+  color: black;
+}
+
+/* SEC2 */
+.sec2 {
+  background-image: url("3.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 16rem;
+  color: white;
+}
+
+/* SEC3 */
+.sec3 {
+  background-image: url("4.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 16rem;
+  color: black;
+}
+
+/* SEC4 */
+.sec4 {
+  background-image: url("5.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 16rem;
+  color: black;
+}
+
+/* FOOTER */
+footer {
+  background-image: url("6.png");
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 1rem;
+  color: black;
+}
+
+.mv {
+
+  text-align: center;
+}
+
+.button-group {
+  display: block;
+  width: 100%;
+}
+
+.section-flex {
+  display: block;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 40px auto;
+  max-width: 428px;
+  padding: 40px 24px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 24px;
+}
+
+.section-img {
+  max-width: 90%;
+  margin: 24px auto 0 auto;
+  display: block;
+}
+
+.section-text {
+  margin-bottom: 16px;
+}
+
+/* --- DESKTOP: ZIGUE-ZAGUE --- */
+@media screen and (min-width: 700px) {
+  .section-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto 32px auto;
+    padding: 48px 80px;
+    border-radius: 32px;
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+
+  .section-flex .section-text, .section-flex .section-img {
+    flex: 1 1 0;
+    max-width: 50%;
+  }
+
+  .section-flex .section-img {
+    margin: 0;
+    display: block;
+    max-width: 90%;
+    border-radius: 24px;
+  }
+
+  .section-flex.reverse {
+    flex-direction: row-reverse;
+    text-align: left;
+  
+  }
+
+  .section-flex.center {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+}
+
+@media screen and (min-width: 700px) {
+  html, body {
+    max-width: 1280px;
+    background: #f6f6f6;
+  }
+
+  body {
+    font-size: 18px;
+  }
+
+  header {
+    padding: 60px 80px 40px 80px;
+    border-radius: 0 0 32px 32px;
+    min-height: 400px;
+  }
+
+  .te {
+    max-width: 700px;
+  }
+
+  .te h1 {
+    font-size: 2.8rem;
+  }
+
+  section {
+    max-width: 900px;
+    padding: 48px 80px;
+    border-radius: 32px;
+    margin-bottom: 32px;
+  }
+
+  section h2 {
+    font-size: 2.2rem;
+  }
+
+  .section-img {
+    max-width: 50%;
+    border-radius: 24px;
+  }
+
+  .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+  }
+
+  .but, .but2 {
+    width: auto;
+    min-width: 220px;
+    margin: 0;
+    font-size: 1.2rem;
+    padding: 16px 0;
+    border-radius: 12px;
+    max-width: 300px;
+    text-align: center;
+  }
+
+
+  footer {
+    height: 160px;
+    font-size: 1.3rem;
+    border-radius: 32px 32px 0 0;
+    margin-top: 48px;
+  }
+}
